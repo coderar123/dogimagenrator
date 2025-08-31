@@ -1,0 +1,12 @@
+#divimg
+{
+    border-width: 20px;
+    border-radius: 10%;
+    height: 100px;
+    width: 100px;
+    border-color:  red;
+    background-color: aqua;
+    margin-left: 40%;
+    object-fit: cover;
+    
+}
